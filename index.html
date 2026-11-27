@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZİKRİMATİK</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <style>
+    body {
+      background-image: url("arkaplan2.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      min-height: 100vh;
+      box-shadow: inset 0px 0px 100px 5px rgba(0, 0, 0, 0.85);
+      ;
+    }
+
+
+    .col-md-3 {
+
+      min-height: 790px;
+
+    }
+
+    .col-md-6 {
+
+      min-height: 790px;
+    }
+     .kutucuk2 {
+      background-color: rgb(17, 52, 17);
+      box-shadow:
+        0 0 15px rgba(212, 175, 55, 0.5),
+        inset 0px 0px 40px 30px rgb(7, 31, 7);
+      justify-content: center;
+      align-items: center;
+      display: flex;
+      height: 550px;
+      color: rgb(255, 241, 181);
+      padding-left: 18px;
+      padding-right: 10px;
+      margin-top: 120px;
+      border-radius: 25px;
+      border: 0.3px solid rgb(214, 197, 100);
+    }
+
+    
+    .kutucuk {
+      box-shadow:
+        0 0 15px rgba(212, 175, 55, 0.5),
+        inset 0px 0px 40px 30px rgb(7, 31, 7);
+      justify-content: center;
+      align-items: center;
+      display: flex;
+      height: 300px;
+      margin-top: 230px;
+      border-radius: 25px;
+      border: 0.3px solid rgb(214, 197, 100);
+    }
+
+   .ayet {
+          font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+  color: rgb(234, 211, 84);
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.6);
+  font-size: 30px;
+  direction: rtl;
+  text-align: center;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0 20px;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+    .ayetMeali {
+      margin-top: 5px;
+      margin-left: 20px;
+      margin-right: 20px;
+      font-size: 17px;
+      display: flex;
+      justify-content: center;
+      color: rgb(245, 234, 184);
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    .ayetBilgisi {
+      font-size: 15px;
+      display: flex;
+      justify-content: center;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      color: rgb(129, 124, 100);
+    }
+
+    .ana-alan {
+      box-shadow:
+        0 0 15px rgba(212, 175, 55, 0.5),
+        inset 0px 0px 100px 5px rgba(0, 0, 0, 0.85);
+      height: 700px;
+      width: 500px;
+      justify-self: center;
+      margin-top: 40px;
+      border-radius: 25px;
+      border: 0.3px solid rgb(214, 197, 100);
+    }
+
+    h2 {
+      margin-left: 35px;
+      margin-top: 10px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      color: rgb(214, 197, 100);
+
+    }
+
+    .ust-alan {
+      background-color: rgb(8, 47, 8);
+      box-shadow:
+        0 0 12px rgb(214, 197, 100),
+        inset 0px 0px 40px 5px rgb(8, 47, 8);
+      height: 200px;
+      margin-left: 30px;
+      margin-right: 30px;
+      border-radius: 25px;
+      padding-top: 13px;
+    }
+
+    .tesbih-bilgisi {
+      margin-left: 20px;
+      margin-right: 20px;
+      padding-top: 5px;
+      height: 128px;
+
+
+
+    }
+
+    .one {
+      font-size: 23px;
+      display: flex;
+      justify-content: center;
+      color: rgb(245, 234, 184);
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+    }
+
+    .two {
+      text-shadow: 0 0 5px rgba(255, 255, 255, 0.6);
+      margin: -5px;
+      display: flex;
+      justify-content: center;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-size: 40px;
+      color: rgb(234, 211, 84);
+
+    }
+
+    .three {
+      font-size: 15px;
+      display: flex;
+      justify-content: center;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      color: rgb(129, 124, 100);
+    }
+
+    .btn-toolbar {
+      justify-content: center;
+    }
+
+
+
+    .sayac {
+      background-color: rgb(8, 47, 8);
+      box-shadow:
+        0 0 12px rgb(214, 197, 100),
+        inset 0px 0px 40px 5px rgb(17, 77, 17);
+
+      height: 250px;
+      width: 250px;
+      margin-left: 125px;
+      border-radius: 50%;
+      border: 0cap;
+      margin-top: 40px;
+      margin-bottom: 50px;
+      font-size: 80px;
+      font-family: 'Times New Roman', Times, serif;
+      color: rgb(245, 234, 184);
+      transition: 0.15s ease;
+    }
+
+    .sayac:active {
+      transform: scale(0.9);
+    }
+
+    .adet-belirtici {
+      font-size: 20px;
+      opacity: 0.7;
+      margin-top: -20px;
+    }
+
+    .sifirla-kutusu {
+      background-color: aquamarine;
+      height: 70px;
+      margin-left: 60px;
+      margin-right: 60px;
+      border-radius: 18px;
+    }
+
+    .btn {
+      background-color: black;
+    }
+
+    .btn:hover {
+      color: black;
+
+    }
+
+    .btn-toolbar {
+      background-color: rgba(2, 36, 2, 0.742);
+      height: 40px;
+      width: 370px;
+      margin-left: 34px;
+      margin-top: 10px;
+      font-size: 30px;
+      padding-top: 0px;
+      padding-bottom: 4px;
+      border-radius: 20px;
+      border: 0px solid rgb(31, 50, 31);
+    }
+
+    .btn-toolbar button {
+      background-color: rgb(10, 42, 10);
+      width: 80px;
+      height: 30px;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      border: 0px solid rgb(31, 50, 31);
+      color: rgb(245, 234, 184);
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sifirla-kutusu {
+      background-color: rgb(8, 47, 8);
+      height: 60px;
+      width: 440px;
+      margin-left: 30px;
+      margin-right: 30px;
+      margin-top: 25px;
+      font-size: 30px;
+      padding-top: 0px;
+      padding-bottom: 4px;
+      border-radius: 20px;
+      border: 0.3px solid rgb(31, 50, 31);
+    }
+
+    .sifirla-kutusu button {
+      background-color: rgb(10, 42, 10);
+      width: 210px;
+      height: 50px;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      margin-left: px;
+      margin-top: 5px;
+      margin-left: 3px;
+      border: 0.3px solid rgb(31, 50, 31);
+      color: rgb(245, 234, 184);
+      font-size: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #one {
+      background-color: rgb(8, 47, 8);
+      font-size: 23px;
+      display: flex;
+      justify-self: center;
+      align-items: center;
+      color: rgb(245, 234, 184);
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+    }
+
+    .dropdown-item {
+      background-color: rgb(245, 234, 184);
+      font-size: 17px;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    .dropdown-item:hover {
+      box-shadow: 0 0 12px rgb(214, 197, 100);
+      background-color: rgb(255, 238, 163);
+    }
+
+    .dropdown-menu {
+      background-color: rgb(245, 234, 184);
+    }
+
+    .btn:focus,
+    .btn:active:focus,
+    .form-select:focus {
+      outline: none;
+      box-shadow: none;
+    }
+  
+</style>
+</head>
+
+<body>
+
+
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3">
+        <div class="kutucuk2">
+          HATİM ADETLERİ <br>
+                    1. Sübhanallah: 70.000 adet <br>
+2. Elhamdülillah: 70.000 adet<br>
+3. Allahu Ekber: 70.000 adet<br>
+4. Estağfirullah: 70.000 adet<br>
+5. Lâ ilâhe illallah: 70.000 adet<br>
+6. Lâ havle velâ kuvvete illâ billâh: 70.000 adet<br>
+7. Sübhanallahi ve bihamdihi: 70.000 adet (Günlük sünnet vird olarak 100 adet)<br>
+8. Sübhanallahil Azîm: 70.000 adet<br>
+9. Allâhümme salli alâ Muhammed: 1.000 veya 70.000 adet<br>
+10. Hasbünallâhü ve ni'mel vekîl: 450 adet (Büyük hatimlerde 70.000 adet)<br>
+(Not: Bu sayıların tamamı halk arasındaki ve tasavvuf geleneğindeki yaygın uygulamalardır; dinen zorunlu bir alt veya üst sınır bulunmaz.)
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="ana-alan">
+          <h2>✦ zikrimatik</h2>
+          <div class="ust-alan">
+            <div class="tesbih-bilgisi">
+              <!-- <nav class="one">Sübhanallah</nav> -->
+
+              <div class="dropdown">
+                <button class="btn  dropdown-toggle" type="button" id="one" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  zikir seçiniz
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                  <li><a class="dropdown-item" id="zikir1">Sübhanallah</a></li>
+                  <li><a class="dropdown-item" id="zikir2">Elhamdülillah</a></li>
+                  <li><a class="dropdown-item" id="zikir3">Allahu Ekber</a></li>
+                  <li><a class="dropdown-item" id="zikir4">Estağfirullah</a></li>
+                  <li><a class="dropdown-item" id="zikir5">La ilahe illallah</a></li>
+                  <li><a class="dropdown-item" id="zikir6">La havle vela guvvete illa billah</a></li>
+                  <li><a class="dropdown-item" id="zikir7">Sübhanallahi ve bihamdihi</a></li>
+                  <li><a class="dropdown-item" id="zikir8">Sübhanallahi'l-azim</a></li>
+                  <li><a class="dropdown-item" id="zikir9">Allahümme salli ala Muhammed</a></li>
+                  <li><a class="dropdown-item" id="zikir10">Hasbünallahi ve ni'mel vekil</a></li>
+
+
+                </ul>
+              </div>
+
+
+              <div class="two"></div>
+              <nav class="three"></nav>
+            </div>
+            <div class="btn-toolbar" role="toolbar" aria-label="Toolbar with button groups">
+              <div class="sayılar">
+                <button type="button" class="btn" id="otuzuc">33</button>
+                <button type="button" class="btn" id="doksandokuz">99</button>
+                <button type="button" class="btn" id="yuz">100</button>
+                <button type="button" class="btn" id="sonsuz">∞</button>
+              </div>
+            </div>
+          </div>
+          <button class="sayac">
+            <nav id="sayacId">0</nav>
+            <nav class="adet-belirtici">/ 33</nav>
+          </button>
+
+
+          <div class="sifirla-kutusu">
+            <div class="sifirla-button">
+              <button type="button" class="btn" id="geriAlButonu"> ⤶ Geri Al</button>
+              <button type="button" class="btn" id="sifirlaButonu"> ↻ Sıfırla</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="kutucuk">
+          <div class="solKutucuk">
+            <nav class="ayet"></nav>
+            <nav class="ayetMeali"></nav>
+            <nav class="ayetBilgisi"></nav>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script type="module" src="app.js"></script>
+
+</body>
+
+</html>
